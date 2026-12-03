@@ -1,0 +1,10 @@
+{
+  "name": "khin-soe-thwel-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Khin Soe Thwel's portfolio, built with plain HTML, CSS, and JavaScript.",
+  "scripts": {
+    "start": "node preview.mjs",
+    "check": "node --check dist/script.js"
+  }
+}
