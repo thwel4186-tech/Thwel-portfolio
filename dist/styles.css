@@ -17,8 +17,8 @@
     --glass-strong: rgba(255, 255, 255, .72);
     --glass-solid: #f3f1ec;
     --glass-border: rgba(255, 255, 255, .78);
-    --line: rgba(119,110,96, .14);
-    --shadow: 0 8px 32px rgba(69,78,58, .06), 0 2px 6px rgba(77,70,58, .025);
+    --line: rgba(119, 110, 96, .14);
+    --shadow: 0 8px 32px rgba(69, 78, 58, .06), 0 2px 6px rgba(77, 70, 58, .025);
     --inset: inset 0 1px 0 rgba(255, 255, 255, .9);
     --button-bg: #526950;
     --button-text: #fff;
@@ -35,16 +35,16 @@
     --muted: #bdb9ac;
     --accent: #bbcea8;
     --accent-strong: #d9e5ce;
-    --glass: rgba(37,42,34, .6);
-    --glass-strong: rgba(46,50,41, .85);
+    --glass: rgba(37, 42, 34, .6);
+    --glass-strong: rgba(46, 50, 41, .85);
     --glass-solid: #292e26;
-    --glass-border: rgba(218,226,207, .16);
-    --line: rgba(218,226,207, .14);
+    --glass-border: rgba(218, 226, 207, .16);
+    --line: rgba(218, 226, 207, .14);
     --shadow: 0 8px 32px rgba(0, 0, 0, .16), 0 2px 6px rgba(0, 0, 0, .08);
     --inset: inset 0 1px 0 rgba(255, 255, 255, .08);
     --button-bg: #bdcfa9;
     --button-text: #273124;
-    --input-bg: rgba(23,27,21, .44)
+    --input-bg: rgba(23, 27, 21, .44)
 }
 
 * {
@@ -283,7 +283,7 @@ h2 {
     height: 950px;
     top: -330px;
     left: -200px;
-    background: radial-gradient(ellipse, rgba(213,225,207, .88), rgba(213,225,207, .3) 42%, transparent 70%)
+    background: radial-gradient(ellipse, rgba(213, 225, 207, .88), rgba(213, 225, 207, .3) 42%, transparent 70%)
 }
 
 .orb-taupe {
@@ -291,7 +291,7 @@ h2 {
     height: 1000px;
     top: -160px;
     right: -380px;
-    background: radial-gradient(ellipse, rgba(227,218,207, .9), rgba(227,218,207, .25) 40%, transparent 70%);
+    background: radial-gradient(ellipse, rgba(227, 218, 207, .9), rgba(227, 218, 207, .25) 40%, transparent 70%);
     animation-delay: -9s
 }
 
@@ -300,7 +300,7 @@ h2 {
     height: 1000px;
     top: 50%;
     left: 10%;
-    background: radial-gradient(ellipse, rgba(236,227,214, .45), transparent 65%);
+    background: radial-gradient(ellipse, rgba(236, 227, 214, .45), transparent 65%);
     animation-delay: -18s
 }
 
@@ -309,7 +309,7 @@ h2 {
     height: 900px;
     top: 25%;
     right: -330px;
-    background: radial-gradient(ellipse, rgba(216,225,208, .4), transparent 66%);
+    background: radial-gradient(ellipse, rgba(216, 225, 208, .4), transparent 66%);
     animation-delay: -4s
 }
 
@@ -328,7 +328,7 @@ h2 {
     width: 600px;
     height: 600px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(191,209,176, .2), transparent 65%);
+    background: radial-gradient(circle, rgba(191, 209, 176, .2), transparent 65%);
     pointer-events: none;
     z-index: 0;
     opacity: 0;
@@ -341,7 +341,7 @@ h2 {
 }
 
 [data-theme=dark] .cursor-light {
-    background: radial-gradient(circle, rgba(141,161,119, .11), transparent 65%)
+    background: radial-gradient(circle, rgba(141, 161, 119, .11), transparent 65%)
 }
 
 main,
@@ -416,7 +416,7 @@ main {
     left: 0;
     height: 36px;
     width: 0;
-    background: rgba(184,200,166, .24);
+    background: rgba(184, 200, 166, .24);
     border: 1px solid rgba(255, 255, 255, .3);
     border-radius: 15px;
     opacity: 0;
@@ -441,13 +441,13 @@ main {
     background: var(--input-bg);
     color: var(--text);
     text-decoration: none;
-    box-shadow: 0 3px 12px rgba(75,71,55, .04);
+    box-shadow: 0 3px 12px rgba(75, 71, 55, .04);
     transition: background .25s, transform .25s, box-shadow .25s
 }
 
 .icon-button:hover {
     background: var(--glass-strong);
-    box-shadow: 0 4px 16px rgba(75,71,55, .09);
+    box-shadow: 0 4px 16px rgba(75, 71, 55, .09);
     transform: translateY(-2px)
 }
 
@@ -507,7 +507,7 @@ main {
 .button-dark {
     background: var(--button-bg);
     color: var(--button-text);
-    box-shadow: 0 6px 17px rgba(63,63,47, .13), inset 0 1px 1px rgba(255, 255, 255, .2)
+    box-shadow: 0 6px 17px rgba(63, 63, 47, .13), inset 0 1px 1px rgba(255, 255, 255, .2)
 }
 
 .button-glass {
@@ -534,7 +534,7 @@ main {
 }
 
 .button:hover {
-    box-shadow: 0 8px 24px rgba(77,82,58, .17);
+    box-shadow: 0 8px 24px rgba(77, 82, 58, .17);
     translate: 0 -2px
 }
 
@@ -657,7 +657,7 @@ button:hover .arrow {
     height: auto;
     animation: sculpture-float 9s ease-in-out infinite;
     transform-origin: center;
-    filter: drop-shadow(0 15px 25px rgba(110,118,91, .06))
+    filter: drop-shadow(0 15px 25px rgba(110, 118, 91, .06))
 }
 
 .floating-tech {
@@ -707,7 +707,7 @@ button:hover .arrow {
     border-radius: 24px;
     min-width: 268px;
     transform: rotate(-2deg);
-    box-shadow: 0 15px 35px rgba(80,78,61, .12), var(--inset)
+    box-shadow: 0 15px 35px rgba(80, 78, 61, .12), var(--inset)
 }
 
 .profile-monogram {
@@ -845,11 +845,11 @@ button:hover .arrow {
 }
 
 .filter-button:hover {
-    background: rgba(207,215,194, .18)
+    background: rgba(207, 215, 194, .18)
 }
 
 .filter-button.is-selected {
-    background: rgba(182,197,168, .35);
+    background: rgba(182, 197, 168, .35);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35);
     color: var(--text);
     font-weight: 700
@@ -898,11 +898,11 @@ button:hover .arrow {
 .project-card:hover {
     background: var(--glass-strong);
     border-color: rgba(255, 255, 255, .95);
-    box-shadow: 0 18px 45px rgba(100,108,78, .11), var(--inset)
+    box-shadow: 0 18px 45px rgba(100, 108, 78, .11), var(--inset)
 }
 
 [data-theme=dark] .project-card:hover {
-    border-color: rgba(198,215,180, .35)
+    border-color: rgba(198, 215, 180, .35)
 }
 
 .shimmer {
@@ -929,12 +929,12 @@ button:hover .arrow {
     border-radius: 18px;
     padding: 15px 15px 8px;
     min-width: 0;
-    background: linear-gradient(135deg, rgba(216,225,208, .42), rgba(255, 255, 255, .35));
+    background: linear-gradient(135deg, rgba(216, 225, 208, .42), rgba(255, 255, 255, .35));
     border: 1px solid rgba(255, 255, 255, .3)
 }
 
 .admin-preview {
-    background: linear-gradient(135deg, rgba(213,225,207, .55), rgba(227,218,207, .4))
+    background: linear-gradient(135deg, rgba(213, 225, 207, .55), rgba(227, 218, 207, .4))
 }
 
 .browser-preview {
@@ -942,7 +942,7 @@ button:hover .arrow {
     border-radius: 14px;
     overflow: hidden;
     background: #f7f7f5;
-    box-shadow: 0 8px 22px rgba(79,74,60, .1);
+    box-shadow: 0 8px 22px rgba(79, 74, 60, .1);
     border: 1px solid rgba(255, 255, 255, .85);
     font-family: var(--font);
     color: #2b2b2b;
@@ -1266,7 +1266,7 @@ button:hover .arrow {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    background: rgba(190,203,178, .37);
+    background: rgba(190, 203, 178, .37);
     border: 1px solid rgba(255, 255, 255, .25);
     border-radius: 8px;
     padding: 3px 9px;
@@ -1433,14 +1433,14 @@ button:hover .arrow {
     border: 1px solid var(--glass-border);
     border-radius: 14px;
     background: var(--input-bg);
-    box-shadow: 0 4px 12px rgba(77,75,57, .04), var(--inset);
+    box-shadow: 0 4px 12px rgba(77, 75, 57, .04), var(--inset);
     transition: translate .3s, background .3s, box-shadow .3s
 }
 
 .tech-grid>li:hover {
     translate: 0 -5px;
     background: var(--glass-strong);
-    box-shadow: 0 7px 15px rgba(92,99,72, .1)
+    box-shadow: 0 7px 15px rgba(92, 99, 72, .1)
 }
 
 .tech-grid li>span:last-child {
@@ -1568,7 +1568,7 @@ button:hover .arrow {
     position: relative;
     padding-left: 29px;
     padding-bottom: 14px;
-    border-left: 1px solid rgba(133,146,116, .45)
+    border-left: 1px solid rgba(133, 146, 116, .45)
 }
 
 .timeline-item:last-child {
@@ -1592,7 +1592,7 @@ button:hover .arrow {
 .timeline-item:first-child::before {
     background: #a5b58f;
     border: 2px solid #d7dfcb;
-    box-shadow: 0 0 0 2px rgba(153,172,132, .2);
+    box-shadow: 0 0 0 2px rgba(153, 172, 132, .2);
     width: 15px;
     height: 15px;
     left: -8px
@@ -1645,7 +1645,7 @@ button:hover .arrow {
     height: 500px;
     left: -100px;
     bottom: -370px;
-    background: radial-gradient(ellipse, rgba(191,204,173, .32), transparent 70%);
+    background: radial-gradient(ellipse, rgba(191, 204, 173, .32), transparent 70%);
     pointer-events: none
 }
 
@@ -1734,7 +1734,7 @@ select {
     padding: 11px 13px;
     font-size: .875rem;
     line-height: 1.5;
-    box-shadow: inset 0 1px 3px rgba(82,77,61, .025);
+    box-shadow: inset 0 1px 3px rgba(82, 77, 61, .025);
     transition: border-color .2s, background .2s, box-shadow .2s
 }
 
@@ -1767,7 +1767,7 @@ textarea:focus,
 select:focus {
     border-color: var(--accent);
     background: var(--glass-strong);
-    box-shadow: 0 0 0 3px rgba(112,135,95, .1)
+    box-shadow: 0 0 0 3px rgba(112, 135, 95, .1)
 }
 
 input:user-invalid,
@@ -1919,11 +1919,11 @@ select option {
     padding: 27px;
     color: var(--text);
     background: var(--glass-solid);
-    box-shadow: 0 25px 100px rgba(62,65,48, .22), var(--inset)
+    box-shadow: 0 25px 100px rgba(62, 65, 48, .22), var(--inset)
 }
 
 .project-dialog::backdrop {
-    background: rgba(62,65,52, .28);
+    background: rgba(62, 65, 52, .28);
     backdrop-filter: blur(7px);
     -webkit-backdrop-filter: blur(7px)
 }
@@ -2578,7 +2578,7 @@ select option {
     }
 
     #site-nav>a[aria-current=location] {
-        background: rgba(182,197,168, .25)
+        background: rgba(182, 197, 168, .25)
     }
 
     .nav-indicator {
@@ -3316,7 +3316,7 @@ select option {
     }
 
     .project-dialog::backdrop {
-        background: rgba(39,44,33, .6)
+        background: rgba(39, 44, 33, .6)
     }
 }
 
@@ -3424,6 +3424,7 @@ html:not(.js) .theme-toggle {
         left: -3%
     }
 }
+
 /* Personal portrait: the original photograph, framed to match the glass hero. */
 .hero-portrait {
     position: relative;
@@ -3433,26 +3434,29 @@ html:not(.js) .theme-toggle {
     padding: 9px;
     border: 1px solid rgba(255, 255, 255, .85);
     border-radius: 34px;
-    background: linear-gradient(145deg, rgba(255,255,255,.72), rgba(213,225,207,.44) 55%, rgba(227,218,207,.6));
-    box-shadow: 0 20px 50px rgba(88,82,66, .13), 0 0 0 6px rgba(255,255,255,.25), inset 0 1px 0 rgba(255,255,255,.95);
+    background: linear-gradient(145deg, rgba(255, 255, 255, .72), rgba(213, 225, 207, .44) 55%, rgba(227, 218, 207, .6));
+    box-shadow: 0 20px 50px rgba(88, 82, 66, .13), 0 0 0 6px rgba(255, 255, 255, .25), inset 0 1px 0 rgba(255, 255, 255, .95);
     rotate: -2deg;
     transition: rotate .5s var(--ease), translate .5s var(--ease), box-shadow .4s;
 }
+
 .hero-portrait::after {
     content: "";
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    box-shadow: inset 0 1px 2px rgba(255,255,255,.85);
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, .85);
     pointer-events: none;
 }
+
 .hero-portrait-image {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 5 / 5;
     overflow: hidden;
-    border-radius: 26px;
+    border-radius: 100px;
     background: #c9c3b5;
-    border: 1px solid rgba(255,255,255,.5);
+    border: 1px solid rgba(255, 255, 255, .5);
 }
+
 .hero-portrait-image img {
     display: block;
     width: 100%;
@@ -3462,19 +3466,39 @@ html:not(.js) .theme-toggle {
     scale: 1.32;
     transform-origin: 50% 72%;
 }
-.hero-portrait + .hero-actions { margin-top: 0; }
+
+.hero-portrait+.hero-actions {
+    margin-top: 0;
+}
+
 [data-theme="dark"] .hero-portrait {
-    background: linear-gradient(145deg, rgba(48,54,43,.8), rgba(92,105,77,.45), rgba(110,99,82,.5));
-    border-color: rgba(221,229,209,.35);
-    box-shadow: 0 20px 50px rgba(0,0,0,.25), 0 0 0 6px rgba(195,207,177,.05), inset 0 1px 0 rgba(255,255,255,.16);
+    background: linear-gradient(145deg, rgba(48, 54, 43, .8), rgba(92, 105, 77, .45), rgba(110, 99, 82, .5));
+    border-color: rgba(221, 229, 209, .35);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .25), 0 0 0 6px rgba(195, 207, 177, .05), inset 0 1px 0 rgba(255, 255, 255, .16);
 }
+
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .hero-portrait:hover { rotate: 0deg; translate: 0 -3px; }
+    .hero-portrait:hover {
+        rotate: 0deg;
+        translate: 0 -3px;
+    }
 }
+
 @media (max-width: 700px) {
-    .hero-portrait { width: min(244px, 82%); margin: 6px 0 28px 4px; padding: 8px; border-radius: 31px; }
-    .hero-portrait-image { border-radius: 23px; }
+    .hero-portrait {
+        width: min(244px, 82%);
+        margin: 6px 0 28px 4px;
+        padding: 8px;
+        border-radius: 31px;
+    }
+
+    .hero-portrait-image {
+        border-radius: 23px;
+    }
 }
+
 @media (max-width: 380px) {
-    .hero-portrait { width: min(220px, 82%); }
+    .hero-portrait {
+        width: min(220px, 82%);
+    }
 }
