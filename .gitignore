@@ -1,3 +1,25 @@
 node_modules/
 .sites-runtime/
 *.log
+
+# Dependencies
+node_modules/
+
+# OpenAI hosting
+.openai/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

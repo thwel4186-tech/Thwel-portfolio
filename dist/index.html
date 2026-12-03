@@ -1,174 +1,482 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#FAF9F6">
-  <meta name="description" content="Khin Soe Thwel is a Junior Developer in Yangon, Myanmar. Explore her agency website, admin panel work, technical skills, and development journey.">
+  <meta name="description"
+    content="Khin Soe Thwel, Junior Developer in Yangon, Myanmar. Explore her agency website, admin panel, fleet system work, skills, and development journey.">
   <meta property="og:title" content="Khin Soe Thwel — Junior Developer">
-  <meta property="og:description" content="Thoughtful code. Useful experiences. A developer portfolio from Yangon, Myanmar.">
+  <meta property="og:description"
+    content="Turning ideas into digital experiences. A developer portfolio from Yangon, Myanmar.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://khin-soe-thwel-developer.polishedgrebe8.chatgpt.site">
   <title>Khin Soe Thwel — Junior Developer</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script>try { if (localStorage.getItem('kst-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch { }</script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M6 18 18 6M6 6h12v12" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5 8.7 8.7 0 1 0 20.5 14.2Z" />
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" />
+      <circle cx="12" cy="10" r="2" />
+    </symbol>
+    <symbol id="i-code" viewBox="0 0 24 24">
+      <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18" />
+    </symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24">
+      <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c3 3 9 3 12 0v-6m4-2v7" />
+    </symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="13" rx="2" />
+      <path d="M8 21h8m-4-5v5" />
+    </symbol>
+    <symbol id="i-database" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="5" rx="8" ry="3" />
+      <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0" />
+    </symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24">
+      <path d="M14 5a6 6 0 0 0-7.5 7.5l-4 4a2.8 2.8 0 0 0 4 4l4-4A6 6 0 0 0 19 9l-4 4-4-4 4-4Z" />
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10" width="14" height="11" rx="2" />
+      <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+    </symbol>
+    <symbol id="i-fleet" viewBox="0 0 24 24">
+      <rect x="5" y="3" width="14" height="16" rx="3" />
+      <path d="M5 10h14m-11 5h1m6 0h1M8 19v2m8-2v2" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="3" />
+      <path d="m3 7 9 6 9-6" />
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="m5 3 4 1 1 5-3 2a15 15 0 0 0 6 6l2-3 5 1 1 4c0 2-2 3-4 2C9 19 5 15 3 7 2 5 3 3 5 3Z" />
+    </symbol>
+    <symbol id="i-github" viewBox="0 0 24 24">
+      <path
+        d="M9 21v-4c-3 .7-4-1-5-2m11 6v-4c0-1 .2-1.7-.6-2.4 3-.3 5.6-1.4 5.6-6.1 0-1.5-.5-2.6-1.4-3.6.1-1 .2-2-.3-2.9-1.5 0-2.8.8-3.6 1.4a13 13 0 0 0-6.6 0C7.3 2.8 6 2 4.5 2c-.5.9-.4 1.9-.3 2.9C3.4 5.9 3 7 3 8.5c0 4.7 2.6 5.8 5.6 6.1-.8.7-.6 1.4-.6 2.4v4" />
+    </symbol>
+    <symbol id="i-up" viewBox="0 0 24 24">
+      <path d="M12 20V4m-6 6 6-6 6 6" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M6 18 18 6" />
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="m7 10 5 5 5-5" />
+    </symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="m12 3 2.6 6.4L21 12l-6.4 2.6L12 21l-2.6-6.4L3 12l6.4-2.6L12 3Z" />
+    </symbol>
+  </svg>
+  <div class="ambient-scene" aria-hidden="true">
+    <div class="ambient-orb orb-sage"></div>
+    <div class="ambient-orb orb-taupe"></div>
+    <div class="ambient-orb orb-cream"></div>
+    <div class="ambient-orb orb-olive"></div>
+    <div class="grain"></div>
+  </div>
+  <div class="cursor-light" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="wordmark" href="#home" aria-label="Khin Soe Thwel, home">KST<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span>Menu</span><span class="menu-icon" aria-hidden="true"></span>
-      </button>
-      <nav id="site-nav" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#skills">Skills</a>
-        <a href="#journey">Journey</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <header class="site-header glass">
+    <a class="wordmark" href="#home" aria-label="Khin Soe Thwel, home">KST<span></span></a>
+    <nav id="site-nav" aria-label="Main navigation"><span class="nav-indicator" aria-hidden="true"></span><a
+        href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg
+          aria-hidden="true" focusable="false" class="icon moon-icon">
+          <use href="#i-moon" />
+        </svg><svg aria-hidden="true" focusable="false" class="icon sun-icon">
+          <use href="#i-sun" />
+        </svg></button>
+      <a class="button button-dark nav-cta magnetic" href="#contact">Let’s talk<svg aria-hidden="true" focusable="false"
+          class="icon arrow">
+          <use href="#i-arrow" />
+        </svg></a>
+      <button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="site-nav"><span class="menu-lines" aria-hidden="true"></span></button>
     </div>
   </header>
 
   <main id="main">
     <section id="home" class="hero container" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="introduction">Hi, I’m Khin Soe Thwel.</p>
-        <h1 id="hero-title">Thoughtful code.<br><span>Useful<br class="desktop-break"> experiences.</span></h1>
-        <p class="role">Junior Developer</p>
-        <p class="bio">I build clear, practical web experiences and enjoy turning everyday problems into working solutions. From agency websites to internal tools, I’m learning by building.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">View Projects</a>
-          <a class="button button-secondary" href="#contact">Contact Me</a>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="sr-only">Khin Soe Thwel — Junior Developer</h1>
+          <figure class="hero-portrait glass">
+            <div class="hero-portrait-image">
+              <img src="assets/my-photo.jpg" width="1634" height="1800" alt="Portrait of Khin Soe Thwel"
+                fetchpriority="high" decoding="async">
+            </div>
+          </figure>
+          <div class="hero-actions"><a class="button button-dark magnetic" href="#work">View Projects<svg
+                aria-hidden="true" focusable="false" class="icon arrow">
+                <use href="#i-arrow" />
+              </svg></a><a class="button button-glass magnetic" href="#contact">Contact Me</a></div>
         </div>
-        <p class="location">Yangon, Myanmar</p>
+        <div class="hero-visual">
+          <div class="sculpture-wrap">
+            <picture>
+              <source srcset="assets/glass-knot-640.webp 640w, assets/glass-knot.webp 1000w"
+                sizes="(max-width:700px) 90vw,48vw" type="image/webp"><img class="glass-sculpture"
+                src="assets/glass-knot.webp" width="1000" height="1000" alt="" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+          <div class="floating-tech tech-js glass" aria-hidden="true"><span>JS</span></div>
+          <div class="floating-tech tech-vue glass" aria-hidden="true"><svg viewBox="0 0 32 28">
+              <path fill="#7e9868" d="M0 0h6l10 17L26 0h6L16 28Z" />
+              <path fill="#43523d" d="M6 0h6l4 7 4-7h6L16 17Z" />
+            </svg></div>
+          <div class="profile-card glass"><span class="profile-monogram">KST<span>.</span></span>
+            <div><strong>Khin Soe Thwel</strong><span>Junior Developer</span></div><svg aria-hidden="true"
+              focusable="false" class="icon">
+              <use href="#i-spark" />
+            </svg>
+          </div>
+        </div>
       </div>
-
-      <div class="code-window" aria-label="A little about me, presented as JavaScript">
-        <div class="window-bar">
-          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span>about-me.js</span>
-          <span class="bar-spacer" aria-hidden="true"></span>
+      <div class="intro-bento">
+        <div class="glass intro-tile reveal"><span class="tile-icon"><svg aria-hidden="true" focusable="false"
+              class="icon">
+              <use href="#i-pin" />
+            </svg></span>
+          <div><strong>Based in Yangon</strong><span>Myanmar</span></div>
         </div>
-        <div class="code-content">
-          <ol class="code-lines" aria-label="Developer profile">
-            <li><code><span class="code-keyword">const</span> developer = {</code></li>
-            <li><code>  name: <span class="code-string">"Khin Soe Thwel"</span>,</code></li>
-            <li><code>  role: <span class="code-string">"Junior Developer"</span>,</code></li>
-            <li><code>  focus: <span class="code-string">"Clean interfaces"</span>,</code></li>
-            <li><code>  approach: <span class="code-string">"Always learning"</span></code></li>
-            <li><code>};</code></li>
-            <li class="blank-line" aria-hidden="true"><code>&nbsp;</code></li>
-            <li><code><span class="code-keyword">export default</span> developer;</code></li>
-          </ol>
-          <p class="code-note">A little curiosity. A lot of care.</p>
+        <div class="glass intro-tile reveal"><span class="tile-icon"><svg aria-hidden="true" focusable="false"
+              class="icon">
+              <use href="#i-code" />
+            </svg></span>
+          <div><strong>Frontend to backend</strong><span>Building useful web experiences</span></div>
+        </div>
+        <div class="glass intro-tile reveal"><span class="tile-icon"><svg aria-hidden="true" focusable="false"
+              class="icon">
+              <use href="#i-cap" />
+            </svg></span>
+          <div><strong>Always learning</strong><span>Computer Science at UoPeople</span></div>
         </div>
       </div>
     </section>
 
-    <section id="work" class="work section container" aria-labelledby="work-title">
-      <div class="section-heading">
-        <h2 id="work-title">Selected work</h2>
-        <p>Real projects. Practical learning.</p>
+    <section id="work" class="section container" aria-labelledby="work-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-label">Projects</p>
+          <h2 id="work-title">Selected work<span class="accent-dot">.</span></h2>
+          <p class="section-description">Real projects. Practical learning.</p>
+        </div>
+        <div class="project-filters glass" role="group" aria-label="Filter projects"><button type="button"
+            class="filter-button is-selected" data-filter="all" aria-pressed="true">All work</button><button
+            type="button" class="filter-button" data-filter="websites" aria-pressed="false">Websites</button><button
+            type="button" class="filter-button" data-filter="internal" aria-pressed="false">Internal tools</button>
+        </div>
       </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-preview agency-preview" aria-hidden="true">
-            <div class="mini-browser">
-              <div class="mini-browser-bar"><span class="window-dots"><i></i><i></i><i></i></span></div>
-              <div class="agency-nav"><strong>Myanmar GSS</strong><span>Home &nbsp; Services &nbsp; About &nbsp; Contact</span></div>
-              <div class="agency-hero">
-                <div><strong>Myanmar GSS</strong><p>Clear information.<br>Meaningful connections.</p><span class="preview-button">Get in touch</span></div>
-                <div class="landscape"><span class="landscape-sun"></span><span class="landscape-hill hill-one"></span><span class="landscape-hill hill-two"></span></div>
+      <p class="sr-only" id="filter-status" aria-live="polite">Showing all 3 projects.</p>
+      <div class="project-grid reveal" data-filter="all">
+        <article class="project-shell project-agency" data-category="websites">
+          <div class="project-card glass tilt-card shimmer">
+            <div class="preview-wrap agency-preview">
+              <div class="browser-preview" aria-hidden="true">
+                <div class="browser-bar"><span></span><span></span><span></span><i>myanmar-gss</i></div>
+                <div class="agency-nav"><strong><span class="agency-mark"></span>Myanmar GSS</strong><span>Home &nbsp;
+                    About &nbsp; Contact</span></div>
+                <div class="agency-scene">
+                  <div class="agency-copy"><strong>Myanmar GSS <br>Agency</strong>
+                    <p>Clear information.<br>Meaningful connections.</p><span>Get in touch</span>
+                  </div>
+                  <div class="architecture">
+                    <div class="building building-one"></div>
+                    <div class="building building-two"></div>
+                    <div class="architecture-leaf"></div>
+                  </div>
+                </div>
+                <div class="agency-mini-grid"><i></i><i></i><i></i></div>
               </div>
-              <div class="agency-services"><div><b>Our services</b><i></i><i></i></div><div><b>About us</b><i></i><i></i></div><div><b>Contact us</b><i></i><i></i></div></div>
+              <p class="preview-caption">Illustrative preview</p>
+            </div>
+            <div class="project-copy"><span class="badge">Work project</span>
+              <h3>Myanmar GSS <br>agency website</h3>
+              <p>An agency website with a clear, approachable web presence.</p>
+              <ul class="tags" aria-label="Agency website technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Bootstrap</li>
+                <li>JavaScript</li>
+                <li>MySQL</li>
+              </ul><a href="#agency-details" class="button button-dark button-small project-open"
+                data-project="agency">View project<svg aria-hidden="true" focusable="false" class="icon arrow">
+                  <use href="#i-arrow" />
+                </svg></a>
             </div>
           </div>
-          <p class="preview-caption">Illustrative interface preview</p>
-          <div class="project-body">
-            <div class="project-type">Work project · Website development</div>
-            <h3>Myanmar GSS agency website</h3>
-            <ul class="tags" aria-label="Agency website technologies"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li><li>MySQL</li></ul>
-            <p>An agency website that brings Myanmar GSS’s information together in a clear, approachable web presence.</p>
-            <p class="contribution"><strong>My contribution:</strong> Built the agency website using HTML, CSS, Bootstrap, and JavaScript, with MySQL for its database.</p>
-            <details class="project-details">
-              <summary>Project details<span class="expand-symbol" aria-hidden="true"></span></summary>
-              <div class="details-content">
-                <h4>Website development</h4>
-                <p>Worked on the agency’s website as part of my junior web developer role, combining page structure, styling, and JavaScript with Bootstrap’s layout components.</p>
-                <p class="project-access">Professional work project. A public demo and source repository are not provided here.</p>
-              </div>
-            </details>
-          </div>
         </article>
-
-        <article class="project-card">
-          <div class="project-preview admin-preview" aria-hidden="true">
-            <div class="mini-browser">
-              <div class="mini-browser-bar"><span class="window-dots"><i></i><i></i><i></i></span></div>
-              <div class="admin-app">
-                <div class="admin-sidebar"><strong>GSS Admin</strong><span class="admin-selected">Dashboard</span><span>Content</span><span>Records</span><span>Settings</span><i></i></div>
-                <div class="admin-content"><div class="admin-topbar"></div><div class="admin-inner"><strong>Overview</strong><div class="admin-stats"><div><i></i><b></b></div><div><i></i><b></b></div><div><i></i><b></b></div></div><div class="admin-table"><b>Recent updates</b><div><i></i><i></i><em></em></div><div><i></i><i></i><em></em></div><div><i></i><i></i><em></em></div><div><i></i><i></i><em></em></div></div></div></div>
+        <article class="project-shell project-admin" data-category="internal">
+          <div class="project-card glass tilt-card shimmer">
+            <div class="preview-wrap admin-preview">
+              <div class="browser-preview" aria-hidden="true">
+                <div class="browser-bar"><span></span><span></span><span></span><i>gss-admin</i></div>
+                <div class="admin-interface">
+                  <div class="admin-sidebar">
+                    <strong>GSS<br>Admin</strong><b>Dashboard</b><span>Content</span><span>Records</span><span>Settings</span>
+                  </div>
+                  <div class="admin-main">
+                    <div class="admin-toolbar"><i></i><span></span></div><strong>Dashboard</strong>
+                    <div class="admin-metrics"><i></i><i></i><i></i></div>
+                    <div class="admin-table">
+                      <div><i></i><i></i><b></b></div>
+                      <div><i></i><i></i><b></b></div>
+                      <div><i></i><i></i><b></b></div>
+                      <div><i></i><i></i><b></b></div>
+                    </div>
+                  </div>
+                </div>
               </div>
+              <p class="preview-caption">Illustrative preview</p>
+            </div>
+            <div class="project-copy"><span class="badge private-badge"><svg aria-hidden="true" focusable="false"
+                  class="icon">
+                  <use href="#i-lock" />
+                </svg>Private internal project</span>
+              <h3>Myanmar GSS <br>admin panel</h3>
+              <p>An internal interface connecting frontend and PHP-backed functionality.</p>
+              <ul class="tags" aria-label="Admin panel technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Bootstrap</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul><a href="#admin-details" class="button button-dark button-small project-open"
+                data-project="admin">View project<svg aria-hidden="true" focusable="false" class="icon arrow">
+                  <use href="#i-arrow" />
+                </svg></a>
             </div>
           </div>
-          <p class="preview-caption">Illustrative interface preview</p>
-          <div class="project-body">
-            <div class="project-type">Work project · Admin panel development</div>
-            <h3>Myanmar GSS admin panel</h3>
-            <ul class="tags" aria-label="Admin panel technologies"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul>
-            <p>An internal administration panel built for Myanmar GSS, bringing frontend interfaces and PHP-backed functionality together.</p>
-            <p class="contribution"><strong>My contribution:</strong> Built the admin panel with HTML, CSS, Bootstrap, JavaScript, PHP, and MySQL.</p>
-            <details class="project-details">
-              <summary>Project details<span class="expand-symbol" aria-hidden="true"></span></summary>
-              <div class="details-content">
-                <h4>From interface to backend</h4>
-                <p>Worked across the admin panel’s web interface and PHP/MySQL stack as part of my professional development work at Myanmar GSS.</p>
-                <p class="project-access">This is internal company work. Source code, live access, and confidential screens are not shared.</p>
-              </div>
-            </details>
-            <span class="private-badge"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="3.5" y="7" width="9" height="7" rx="1.5"/><path d="M5.5 7V4.5a2.5 2.5 0 0 1 5 0V7"/></svg>Private internal project</span>
+        </article>
+        <article class="project-shell project-fleet" data-category="internal">
+          <div class="fleet-card glass shimmer"><span class="tile-icon"><svg aria-hidden="true" focusable="false"
+                class="icon">
+                <use href="#i-fleet" />
+              </svg></span>
+            <div class="fleet-copy">
+              <h3>GSS Fleet Management System</h3>
+              <p>Design maintenance &amp; interface updates.</p>
+            </div><span class="badge private-badge"><svg aria-hidden="true" focusable="false" class="icon">
+                <use href="#i-lock" />
+              </svg>Private internal project</span><a href="#fleet-details"
+              class="button button-glass button-small project-open" data-project="fleet">View details<svg
+                aria-hidden="true" focusable="false" class="icon arrow">
+                <use href="#i-arrow" />
+              </svg></a>
           </div>
         </article>
       </div>
+      <div class="project-fallbacks" aria-label="More about my project contributions">
+        <details id="agency-details">
+          <summary>Agency website contributions</summary>
+          <p>Built the Myanmar GSS agency website with HTML, CSS, Bootstrap, JavaScript, and MySQL as part of my junior
+            web developer role. This is professional work; a public demo and source repository are not provided here.
+          </p>
+        </details>
+        <details id="admin-details">
+          <summary>Admin panel contributions</summary>
+          <p>Built the Myanmar GSS admin panel using HTML, CSS, Bootstrap, JavaScript, PHP, and MySQL. This is internal
+            company work; confidential screens, live access, and source code are not shared.</p>
+        </details>
+        <details id="fleet-details">
+          <summary>Fleet system contributions</summary>
+          <p>Maintained the design and delivered interface updates for the GSS Fleet Management System. This is an
+            internal work project. Its technology stack has not been specified.</p>
+        </details>
+      </div>
     </section>
 
-    <section id="skills" class="skills section" aria-labelledby="skills-title">
-      <div class="container">
-        <h2 id="skills-title">A growing toolkit</h2>
-        <div class="skills-grid">
-          <div class="skill-group"><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>Vue.js</li></ul></div>
-          <div class="skill-group"><h3>Backend</h3><ul><li>Java</li><li>Spring</li><li>PHP</li><li>Laravel</li><li>MySQL</li><li>PostgreSQL</li></ul></div>
-          <div class="skill-group"><h3>Tools</h3><ul><li>GitHub</li></ul><p class="toolkit-note">Always making room<br>for something new.</p></div>
+    <section id="skills" class="section container" aria-labelledby="skills-title">
+      <div class="reveal">
+        <p class="section-label">Skills</p>
+        <h2 id="skills-title">The tools behind the work<span class="accent-dot">.</span></h2>
+      </div>
+      <div class="skills-bento">
+        <div class="glass skill-card reveal shimmer">
+          <h3><svg aria-hidden="true" focusable="false" class="icon">
+              <use href="#i-screen" />
+            </svg>Frontend</h3>
+          <ul class="tech-grid">
+            <li><span aria-hidden="true" class="tech-logo logo-html">H5</span><span>HTML</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-css">#</span><span>CSS</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-js">JS</span><span>JavaScript</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-bootstrap">B</span><span>Bootstrap</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-vue">V</span><span>Vue.js</span></li>
+          </ul>
+        </div>
+        <div class="glass skill-card reveal shimmer">
+          <h3><svg aria-hidden="true" focusable="false" class="icon">
+              <use href="#i-database" />
+            </svg>Backend &amp; databases</h3>
+          <ul class="tech-grid">
+            <li><span aria-hidden="true" class="tech-logo logo-java">Jv</span><span>Java</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-spring">S</span><span>Spring</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-php">php</span><span>PHP</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-laravel">L</span><span>Laravel</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-mysql">My</span><span>MySQL</span></li>
+            <li><span aria-hidden="true" class="tech-logo logo-postgres">Pg</span><span>PostgreSQL</span></li>
+          </ul>
+        </div>
+        <div class="glass skill-card tools-card reveal shimmer">
+          <h3><svg aria-hidden="true" focusable="false" class="icon">
+              <use href="#i-tool" />
+            </svg>Tools</h3>
+          <ul class="tech-grid">
+            <li><svg aria-hidden="true" focusable="false" class="icon github-tech">
+                <use href="#i-github" />
+              </svg><span>GitHub</span></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="journey" class="journey section container" aria-labelledby="journey-title">
-      <h2 id="journey-title">Learning, building, growing.</h2>
+    <section id="journey" class="section container journey-layout" aria-labelledby="journey-title">
+      <div class="journey-intro reveal">
+        <p class="section-label">Journey</p>
+        <h2 id="journey-title">Always moving <br>forward<span class="accent-dot">.</span></h2>
+        <p>Learning by building.<br>Growing through practice.</p><span class="journey-line" aria-hidden="true"></span>
+      </div>
       <ol class="timeline">
-        <li class="timeline-item current"><div class="timeline-heading"><h3>Junior Web Developer</h3><span class="timeline-status">Current</span></div><p>Building the Myanmar GSS agency website and admin panel. Maintaining the design and delivering interface updates for the GSS Fleet Management System.</p></li>
-        <li class="timeline-item"><div class="timeline-heading"><h3>Bachelor’s in Computer Science</h3><span class="timeline-status">In progress</span></div><p class="institution">University of the People (UoPeople)</p><p>Building a deeper foundation in computer science alongside practical web development experience.</p></li>
-        <li class="timeline-item"><div class="timeline-heading"><h3>B.Sc. in Chemistry</h3></div><p>A background in science, with an analytical approach to learning and solving problems.</p></li>
+        <li class="timeline-item reveal">
+          <div class="glass timeline-card">
+            <div class="timeline-heading">
+              <h3>Junior Web Developer</h3><span class="badge">Current</span>
+            </div>
+            <p>Built the Myanmar GSS agency website and admin panel. Maintain the design and update the GSS Fleet
+              Management System.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="glass timeline-card">
+            <div class="timeline-heading">
+              <h3>Bachelor’s in Computer Science</h3><span class="badge">In progress</span>
+            </div>
+            <p>University of the People (UoPeople)</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="glass timeline-card">
+            <h3>B.Sc. in Chemistry</h3>
+            <p>A scientific foundation in analytical thinking and problem solving.</p>
+          </div>
+        </li>
       </ol>
     </section>
 
-    <section id="contact" class="contact section container" aria-labelledby="contact-title">
-      <h2 id="contact-title">Let’s build something useful.</h2>
-      <p class="contact-copy">Have a project in mind or an opportunity to share?<br>I’d love to hear from you.</p>
-      <div class="contact-links">
-        <a class="email-link" href="mailto:thwel4186@gmail.com">thwel4186@gmail.com</a>
-        <a href="tel:+959970200821">09970200821</a>
-        <a href="https://github.com/thwel4186-tech" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+    <section id="contact" class="section container" aria-labelledby="contact-title">
+      <div class="contact-bento glass reveal">
+        <div class="contact-copy">
+          <p class="section-label">Contact</p>
+          <h2 id="contact-title">Have something <br>in mind?<br><span class="gradient-text">Let’s build it.</span></h2>
+          <div class="contact-links"><a href="mailto:thwel4186@gmail.com"><svg aria-hidden="true" focusable="false"
+                class="icon">
+                <use href="#i-mail" />
+              </svg>thwel4186@gmail.com</a><a href="tel:+959970200821"><svg aria-hidden="true" focusable="false"
+                class="icon">
+                <use href="#i-phone" />
+              </svg>09970200821</a><a href="https://github.com/thwel4186-tech" target="_blank"
+              rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon">
+                <use href="#i-github" />
+              </svg>GitHub<svg aria-hidden="true" focusable="false" class="icon external-arrow">
+                <use href="#i-arrow" />
+              </svg><span class="sr-only"> (opens in a new tab)</span></a></div>
+        </div>
+        <form id="contact-form" class="contact-form glass" action="mailto:thwel4186@gmail.com" method="post"
+          enctype="text/plain" aria-label="Prepare an email to Khin Soe Thwel">
+          <div class="form-row">
+            <div class="form-field"><label for="contact-name">Name</label><input id="contact-name" name="name"
+                autocomplete="name" placeholder="Your name" required maxlength="100"></div>
+            <div class="form-field"><label for="contact-email">Email</label><input id="contact-email" name="email"
+                type="email" autocomplete="email" placeholder="Your email" required maxlength="254"></div>
+          </div>
+          <div class="form-field"><label for="contact-topic">I’m reaching out about</label>
+            <div class="select-wrap"><select id="contact-topic" name="topic" required>
+                <option value="" disabled selected>Select an option</option>
+                <option>Project collaboration</option>
+                <option>Job opportunity</option>
+                <option>Say hello</option>
+              </select><svg aria-hidden="true" focusable="false" class="icon">
+                <use href="#i-chevron" />
+              </svg></div>
+          </div>
+          <div class="form-field"><label for="contact-message">Your message</label><textarea id="contact-message"
+              name="message" rows="4" placeholder="Tell me a little about your idea…" required
+              maxlength="2000"></textarea></div>
+          <div class="form-bottom"><button class="button button-dark form-submit" type="submit"><span
+                class="submit-label">Prepare email draft</span><span class="button-spinner"
+                aria-hidden="true"></span><svg aria-hidden="true" focusable="false" class="icon arrow">
+                <use href="#i-arrow" />
+              </svg></button>
+            <p>Continue in your email app.<br>Nothing is sent automatically.</p>
+          </div>
+          <div class="draft-result" role="status" aria-live="polite" hidden><strong>Your draft is ready.</strong>
+            <p>Open your email app to review and send it.</p><a id="draft-link" class="text-link"
+              href="mailto:thwel4186@gmail.com">Open email draft<svg aria-hidden="true" focusable="false"
+                class="icon arrow">
+                <use href="#i-arrow" />
+              </svg></a>
+          </div>
+          <noscript>
+            <p class="form-note">To get in touch, use <a href="mailto:thwel4186@gmail.com">thwel4186@gmail.com</a>.
+              JavaScript is needed to prepare a draft from this form.</p>
+          </noscript>
+        </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer container">
-    <a class="wordmark" href="#home" aria-label="Back to top">KST<span>.</span></a>
-    <p>Made with care in Yangon.</p>
+    <div class="glass footer-inner"><a class="wordmark" href="#home"
+        aria-label="Khin Soe Thwel, back to top">KST<span>.</span></a>
+      <p>Made with care in Yangon.</p><a class="icon-button" href="#home" aria-label="Back to top"><svg
+          aria-hidden="true" focusable="false" class="icon">
+          <use href="#i-up" />
+        </svg></a>
+    </div>
   </footer>
+  <dialog id="project-dialog" class="project-dialog glass" aria-labelledby="dialog-title">
+    <div class="dialog-top"><span class="section-label">Project notes</span><button class="icon-button dialog-close"
+        type="button" aria-label="Close project details"><svg aria-hidden="true" focusable="false" class="icon">
+          <use href="#i-close" />
+        </svg></button></div>
+    <div class="dialog-content"><span id="dialog-badge" class="badge"></span>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <h3>My contribution</h3>
+      <p id="dialog-contribution"></p>
+      <h3 id="dialog-stack-heading">Technologies</h3>
+      <ul id="dialog-tags" class="tags"></ul>
+      <p class="dialog-access" id="dialog-access"></p>
+    </div>
+    <div class="dialog-bottom"><a class="button button-dark dialog-contact" href="#contact">Let’s talk<svg
+          aria-hidden="true" focusable="false" class="icon arrow">
+          <use href="#i-arrow" />
+        </svg></a><button type="button" class="button button-glass dialog-close">Close</button></div>
+  </dialog>
 </body>
+
 </html>
